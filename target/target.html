@@ -1,0 +1,41 @@
+<head>
+  <style>
+      body { margin: 0; }
+      .fixed-bottom-left {
+        position: fixed;
+        bottom: 10px;
+        left: 10px;
+        font-size: 16px;
+        font-weight: bold;
+        color: white;
+        font-family: monospace;
+      }
+      .fixed-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: none;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+      }
+  </style>
+</head>
+
+<body>
+
+  <div id="3d-graph"></div>
+  <script src="target.js"></script>
+  <script src="../dist/main.js"></script>
+  <div id="projectName" class="fixed-bottom-left"></div>
+
+</body>
+

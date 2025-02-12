@@ -1,0 +1,25 @@
+{
+  "name": "standalone-html-js-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "package": "./package.sh",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "./node_modules/.bin/webpack-cli"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "webpack": "5.97",
+    "webpack-cli": "6.0"
+  },
+  "dependencies": {
+    "3d-force-graph": "1.76",
+    "3d-force-graph-vr": "2.4",
+    "dat.gui": "0.7",
+    "three": "0.173",
+    "three-spritetext": "1.9"
+  }
+}
