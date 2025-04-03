@@ -4,7 +4,7 @@ STAMP=`date +%F-%H%M`
 TEMPDIR=`mktemp -d`
 CURRDIR=`pwd`
 OUTDIR=$CURRDIR/out
-PROJECT=target-001
+PROJECT=graph-viewer
 PROJECT_DIR=$TEMPDIR/$PROJECT
 
 mkdir $OUTDIR
