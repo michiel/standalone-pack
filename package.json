@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "webpack": "5.97",
+    "webpack": "5.105",
     "webpack-cli": "6.0"
   },
   "dependencies": {
